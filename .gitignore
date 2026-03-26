@@ -1,0 +1,16 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Project-specific folders
+test_images/
+trash_candidates/
+junk/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# User-specific local files (optional but recommended)
+.vscode/
+.env
